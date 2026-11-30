@@ -46,7 +46,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Extensions.Configuration" Version="11.0.919" />
+        <PackageReference Include="Soenneker.Extensions.Configuration" Version="11.0.920" />
         <PackageReference Include="Soenneker.Hashing.Pbkdf2" Version="11.0.73" />
         <PackageReference Include="Soenneker.Security.Parsers.BasicAuth" Version="11.0.43" />
         <PackageReference Include="Soenneker.Security.Util" Version="11.0.63" />
