@@ -36,7 +36,8 @@ public sealed class BasicAuthValidator : Validator.Validator, IBasicAuthValidato
 
             if (!parsed)
             {
-                _logger.LogWarning("Could not parse basic credentials");
+                if (_logger.IsEnabled(LogLevel.Warning))
+                    _logger.LogWarning("Could not parse basic credentials");
                 throw new UnauthorizedAccessException("Invalid credentials");
             }
 
@@ -46,7 +47,8 @@ public sealed class BasicAuthValidator : Validator.Validator, IBasicAuthValidato
 
             if (!usernameValid || !passwordValid)
             {
-                _logger.LogWarning("Invalid Basic Auth credentials provided");
+                if (_logger.IsEnabled(LogLevel.Warning))
+                    _logger.LogWarning("Invalid Basic Auth credentials provided");
                 throw new UnauthorizedAccessException("Invalid credentials");
             }
 
@@ -72,7 +74,8 @@ public sealed class BasicAuthValidator : Validator.Validator, IBasicAuthValidato
 
             if (!parsed)
             {
-                _logger.LogWarning("Could not parse basic credentials");
+                if (_logger.IsEnabled(LogLevel.Warning))
+                    _logger.LogWarning("Could not parse basic credentials");
                 return false;
             }
 
@@ -82,7 +85,8 @@ public sealed class BasicAuthValidator : Validator.Validator, IBasicAuthValidato
 
             if (!usernameValid || !passwordValid)
             {
-                _logger.LogWarning("Invalid Basic Auth credentials provided");
+                if (_logger.IsEnabled(LogLevel.Warning))
+                    _logger.LogWarning("Invalid Basic Auth credentials provided");
                 return false;
             }
 
